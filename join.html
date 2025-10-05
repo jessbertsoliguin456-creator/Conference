@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join Meeting - DHVSU</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="join.css">
+</head>
+<body>
+  <header>
+    <img src="DHVSU-LOGO.png" alt="DHVSU Logo" draggable="false" />
+    <img src="ccs-logo.png" alt="CSS Logo" draggable="false" class="ccs-logo" />
+  </header>
+
+  <main>
+    <h1>Join a Meeting</h1>
+    <video id="videoPreview" autoplay playsinline muted></video>
+    <input 
+      type="text" 
+      id="inputCode" 
+      placeholder="Enter Meeting Code" 
+      aria-label="Meeting Code" 
+      maxlength="12" />
+    <div class="error" id="errorMsg"></div>
+    <button id="joinBtn" aria-label="Join Meeting">Join</button>
+  </main>
+
+  <!-- External JS -->
+  <script src="join.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #b4bcc6, #3b82f6);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+header img {
+  height: 70px;
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,0.05));
+}
+
+.ccs-logo {
+  height: 60px;
+}
+
+main {
+  background: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  padding: 2.5rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.9rem;
+  color: #202124;
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+}
+
+video {
+  width: 100%;
+  height: 260px;
+  background: #000;
+  border-radius: 14px;
+  margin-bottom: 1.25rem;
+  object-fit: cover;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1.5px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+  letter-spacing: 1.2px;
+  transition: all 0.25s ease;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 3px rgba(26,115,232,0.15);
+}
+
+.error {
+  color: #d93025;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  min-height: 1.2rem;
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.95rem 2.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 8px rgba(26, 115, 232, 0.3);
+}
+
+button:hover {
+  background-color: #1669c1;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(22, 105, 193, 0.4);
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 2rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  video {
+    height: 200px;
+  }
+}

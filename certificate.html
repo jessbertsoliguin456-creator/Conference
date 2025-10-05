@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Certificate of Attendance</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS File -->
+  <link rel="stylesheet" href="certificate.css">
+
+  <!-- html2canvas Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+  <div id="certificate">
+    <div class="logo-container">
+      <img src="DHVSU-LOGO.png" alt="DHVSU Logo" />
+      <img src="ccs-logo.png" alt="css-logo" />
+    </div>
+
+    <div>
+      <div class="title">Certificate of Attendance</div>
+      <img class="divider" src="https://www.svgrepo.com/show/375171/ornamental-divider.svg" alt="Divider">
+      <div class="subtitle">This certificate is proudly presented to</div>
+    </div>
+
+    <div class="name" id="certName">Juan Dela Cruz</div>
+
+    <div class="cert-details">
+      for successfully attending the conference entitled:
+      <strong id="conferenceTitle">
+        DHVSU Virtual Conference 2025: Innovations in Education and Technology
+      </strong>
+      held on <span id="certDate"></span>.
+    </div>
+
+    <div class="signature-section">
+      <div class="signature-box">
+        <div class="signature-line"></div>
+        <div class="signature-label">Facilitator</div>
+      </div>
+      <div class="signature-box">
+        <div class="signature-line"></div>
+        <div class="signature-label">Dean / Head of Department</div>
+      </div>
+    </div>
+  </div>
+
+  <button id="downloadBtn">Download Certificate</button>
+
+  <!-- JS File -->
+  <script src="certificate.js"></script>
+</body>
+</html>

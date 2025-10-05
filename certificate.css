@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  padding: 2rem;
+  background: #e5e5e5;
+  font-family: 'Playfair Display', serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#certificate {
+  width: 1123px;
+  height: 794px;
+  background: #fffdf7;
+  border: 12px solid #d4af37;
+  outline: 8px solid #1a237e;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  padding: 60px 80px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Watermark */
+#certificate::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 500px;
+  height: 500px;
+  background: url("DHVSU-LOGO.png") no-repeat center;
+  background-size: contain;
+  opacity: 0.06;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.logo-container {
+  text-align: center;
+  margin-bottom: 1rem;
+  z-index: 1;
+}
+
+.logo-container img {
+  height: 100px;
+  gap: 1.5rem;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #1a237e;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  letter-spacing: 2px;
+  z-index: 1;
+}
+
+.divider {
+  margin: 1rem auto;
+  width: 220px;
+  opacity: 0.8;
+}
+
+.subtitle {
+  font-size: 1.6rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+}
+
+.name {
+  font-size: 5rem;
+  font-family: 'Great Vibes', cursive;
+  color: #000;
+  margin: 1rem 0;
+  position: relative;
+  z-index: 2;
+}
+
+.cert-details {
+  font-size: 1.3rem;
+  color: #2c2c2c;
+  line-height: 2.2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cert-details strong {
+  display: block;
+  font-size: 1.5rem;
+  color: #1a237e;
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+.signature-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+  padding: 0 40px;
+  z-index: 1;
+}
+
+.signature-box {
+  text-align: center;
+  width: 320px;
+}
+
+.signature-line {
+  border-top: 2px solid #000;
+  margin-bottom: 0.5rem;
+  margin-top: 3rem;
+}
+
+.signature-label {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#downloadBtn {
+  margin-top: 2rem;
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  background: linear-gradient(45deg, #d4af37, #c79810);
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+#downloadBtn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #c79810, #d4af37);
+}
+
+@media (max-width: 1200px) {
+  #certificate {
+    transform: scale(0.75);
+    transform-origin: top center;
+  }
+}

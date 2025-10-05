@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create Meeting - DHVSU</title>
+  <link rel="stylesheet" href="create.css" />
+</head>
+<body>
+  <header>
+    <img src="DHVSU-LOGO.png" alt="DHVSU Logo" />
+    <img src="ccs-logo.png" alt="CCS Logo" />
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Create a Meeting</h1>
+      <p class="subtitle">Start your video conference session</p>
+
+      <div class="video-container">
+        <video id="videoPreview" autoplay playsinline muted></video>
+        <div class="video-overlay">
+          <div class="status-badge" id="statusBadge">Camera Ready</div>
+        </div>
+      </div>
+
+      <div class="error" id="errorMsg"></div>
+
+      <div class="code-section" id="codeSection">
+        <div class="code-label">Meeting Code</div>
+        <div id="meetingCode" class="empty">Click "Generate Code" to start</div>
+        
+        <div class="link-container" id="linkContainer">
+          <div class="link-box">
+            <input type="text" id="meetingLink" readonly />
+            <button class="copy-btn" id="copyBtn" onclick="copyLink()">Copy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button class="action-btn generate" onclick="generateMeetingCode()">
+          <span>🔑</span> Generate Code
+        </button>
+        <button class="action-btn join" id="joinBtn" onclick="goToConference()" disabled>
+          <span>🎥</span> Start Conference
+        </button>
+      </div>
+    </div>
+  </main>
+
+<script src="create.js"></script>
+
+</body>
+</html>

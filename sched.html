@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form - DHVSU</title>
+  <link rel="stylesheet" href="sched.css">
+</head>
+<body>
+  <main>
+    <h1>Conference Form</h1>
+    <p class="subtitle">Fill in the details below</p>
+
+    <form id="conferenceForm">
+      <div class="form-group">
+        <label for="title">Title</label>
+        <input type="text" id="title" name="title" placeholder="Enter title" required>
+        <div class="error" id="titleError">Title is required</div>
+      </div>
+
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        <div class="error" id="nameError">Name is required</div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <div class="error" id="emailError">Valid email is required</div>
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea id="description" name="description" placeholder="Enter description"></textarea>
+      </div>
+
+      <button type="submit">Submit</button>
+
+      <div class="success" id="successMsg">
+        Form submitted successfully!
+      </div>
+    </form>
+  </main>
+
+  <script>
+    document.getElementById('conferenceForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Simple validation
+      let isValid = true;
+      const title = document.getElementById('title').value.trim();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+
+      if (!title) {
+        document.getElementById('titleError').classList.add('active');
+        isValid = false;
+      } else {
+        document.getElementById('titleError').classList.remove('active');
+      }
+
+      if (!name) {
+        document.getElementById('nameError').classList.add('active');
+        isValid = false;
+      } else {
+        document.getElementById('nameError').classList.remove('active');
+      }
+
+      if (!email || !email.includes('@')) {
+        document.getElementById('emailError').classList.add('active');
+        isValid = false;
+      } else {
+        document.getElementById('emailError').classList.remove('active');
+      }
+
+      if (isValid) {
+        document.getElementById('successMsg').classList.add('active');
+        this.reset();
+        
+        setTimeout(() => {
+          document.getElementById('successMsg').classList.remove('active');
+        }, 3000);
+      }
+    });
+  </script>
+</body>
+</html>

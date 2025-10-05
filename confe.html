@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conference Room</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="confe.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <h3>Conference Room</h3>
+    <div>
+      <span id="clock" style="margin-right: 16px;"></span>
+      <span id="duration" style="margin-left: 16px;"></span>
+      <button class="leave-btn" onclick="leaveMeeting()">Leave</button>
+    </div>
+  </div>
+
+  <div class="video-grid" id="videoGrid"></div>
+  <video id="screenVideo" autoplay muted playsinline></video>
+
+  <div class="chat-box" id="chatBox">
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-message">Hi everyone!</div>
+      <div class="chat-message self">Hello!</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="chatInput" placeholder="Type a message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <div class="notes-box" id="notesBox">
+    <textarea id="notesArea" placeholder="Type your notes here..."></textarea>
+  </div>
+
+  <div class="participants-box" id="participantsBox">
+    <h4 style="padding: 14px; border-bottom: 1px solid #ddd;">Participants</h4>
+    <ul id="participantList" style="list-style: none; padding: 10px; overflow-y: auto; flex: 1;"></ul>
+  </div>
+
+  <!-- Share Link Modal -->
+  <div class="share-link-modal" id="shareLinkModal">
+    <div class="share-link-content">
+      <h3>🔗 Share Conference Link</h3>
+      <p style="color: #666; margin-bottom: 20px;">Share this link with participants to join the conference</p>
+      
+      <div class="code-display" id="conferenceCode">ABC123</div>
+      
+      <div class="link-input-group">
+        <input type="text" id="shareableLink" readonly />
+        <button class="copy-btn" id="copyBtn" onclick="copyLink()">Copy Link</button>
+      </div>
+      
+      <p style="color: #666; font-size: 14px; margin-bottom: 20px;">
+        Or share the conference code: <strong id="codeOnly">ABC123</strong>
+      </p>
+      
+      <button class="close-modal-btn" onclick="closeShareModal()">Close</button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="micBtn" onclick="toggleMic()">🎤 Mic On</button>
+    <button id="camBtn" onclick="toggleCamera()">🎥 Cam On</button>
+    <button onclick="shareScreen()">🖥️ Share</button>
+    <button onclick="toggleChat()">💬 Chat</button>
+    <button onclick="toggleNotes()">📝 Notes</button>
+    <button onclick="muteAll()">🔇 Mute All</button>
+    <button onclick="toggleFullscreen()">⛶ Fullscreen</button>
+    <button onclick="toggleParticipants()">👥 Participants</button>
+    <button onclick="raiseHand()">✋ Raise Hand</button>
+    <button onclick="downloadNotes()">⬇️ Download Notes</button>
+    <button onclick="clearChat()">🧹 Clear Chat</button>
+    <button onclick="showShareLink()">🔗 Share Link</button>
+  </div>
+
+  <script src="confe.js"></script>
+</body>
+</html>

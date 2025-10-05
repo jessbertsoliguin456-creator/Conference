@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DHVSU Conference Dashboard</title>
+  <link rel="stylesheet" href="landing.css" />
+</head>
+<body>
+  <header>
+    <img src="DHVSU-LOGO.png" alt="DHVSU Logo" draggable="false" />
+    <img src="ccs-logo.png" alt="CSS Logo" draggable="false" />
+  </header>
+
+  <main>
+    <div class="brand-title">DHVCON</div>
+    <div class="brand-subtitle">Don Honorio Ventura State University Conference Platform</div>
+    
+    <h1>Welcome, <span id="usernameDisplay">User</span></h1>
+    <p class="welcome-text">Manage your meetings efficiently. Select an option below to get started.</p>
+    <div class="btn-group">
+      <button id="joinMeetingBtn" aria-label="Join Meeting">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M10 17l5-5-5-5v10z"></path>
+        </svg>
+        Join Meeting
+      </button>
+      <button id="createMeetingBtn" aria-label="Create Meeting">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19 13H13V19H11V13H5V11H11V5H13V11H19V13Z" />
+        </svg>
+        Create Meeting
+      </button>
+      <button id="scheduleMeetingBtn" aria-label="Schedule Meeting">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 14H5V9h14v9Zm0-11H5V6h14v1Z" />
+        </svg>
+        Schedule Meeting
+      </button>
+    </div>
+  </main>
+  <script src="landing.js"></script>
+</body>
+</html>
